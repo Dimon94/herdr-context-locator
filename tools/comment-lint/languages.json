@@ -1,0 +1,9 @@
+{
+  ".bash": "bash",
+  ".gitignore": "gitignore",
+  ".py": "python",
+  ".sh": "bash",
+  ".toml": "toml",
+  ".yaml": "yaml",
+  ".yml": "yaml"
+}
